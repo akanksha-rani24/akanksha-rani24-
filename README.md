@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Akanksha Rani 👋</h1>
 
 <p align="center">
-  <em>Information Science undergrad @ RVCE Bengaluru &nbsp;·&nbsp; Problem solver &nbsp;·&nbsp; Always building something</em>
+  <em>Information Science undergrad @ RVCE Bengaluru &nbsp;·&nbsp; </em>
 </p>
 
 <p align="center">
