@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Akanksha Rani 👋</h1>
 
 <p align="center">
-  <em>Information Science undergrad @ RVCE Bengaluru &nbsp;·&nbsp; </em>
+  <em>Information Science undergrad @ RVCE Bengaluru &nbsp; </em>
 </p>
 
 <p align="center">
@@ -24,7 +24,6 @@
 - 💼 Former **Data Analyst Intern** at BioPharm Solutions
 - 💡 Enjoy turning ideas into working products — from backend logic to user-facing interfaces
 - 🛠️ Comfortable working across the stack — data, APIs, dashboards, and more
-- 🌱 Always learning, always shipping
 
 ---
 
